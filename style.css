@@ -1,0 +1,604 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+nav {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+* {
+  font-family: Poppins, Sans-Serif;
+}
+
+@media (min-width: 1024px){
+
+nav .logo a {
+  font-family: Montserrat;
+  font-weight: bold;
+}
+
+.logo a {
+  text-decoration: none;
+  font-family: Montserrat;
+  font-size: 1.5rem;
+  font-weight: 3px;
+  color: #daa520;
+}
+
+nav ul.nav-links {
+  list-style: none;
+  display: flex;
+  text-decoration: none;
+  float: right;
+}
+
+.nav-links li {
+  display: inline;
+}
+
+
+.nav-links li a{
+  text-decoration: none;
+  color: black;
+}
+
+nav li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px; /* Sesuaikan jarak garis dari teks */
+  width: 100%;
+  height: 2px; /* Sesuaikan tebal garis */
+  background-color: #daa520; /* Ganti dengan warna yang Anda inginkan */
+  transform: scaleX(0); /* Awalnya garis tidak terlihat */
+  transition: transform 0.3s ease-in-out; /* Animasi saat hover */
+}
+
+nav li a:hover::after {
+  transform: scaleX(1); /* Garis muncul saat di-hover */
+}
+
+nav li {
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav button {
+  background-color: transparent; 
+  border: 2px solid #daa520;
+  border-radius: 2rem;
+  color: #daa520;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+nav button a {
+  text-decoration: none;
+  color:#daa520;
+}
+
+header {
+  text-align: center;
+  position: relative;
+  width: 100%;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  border-radius: 20px;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+}
+
+.banner-text button {
+  /* Gaya tombol disesuaikan dengan kebutuhan */
+  background-color: transparent;
+  color: white;
+  padding: 10px 20px;
+  border: 2px solid #ffff;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+.banner-text button a{
+  text-decoration: none;
+  color: white;
+}
+
+header img {
+  width: 100%;
+  position: relative;
+}
+
+main {
+  background-color: #ffff;
+  padding: 20px;
+ }
+}
+
+.biodata {
+  position: absolute;
+  bottom: -350px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 200px;
+  margin: 0 auto;
+  margin-top: 500px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffff;
+  border: 4px solid #daa520;
+  border-radius: 20px;
+  padding: 10px;
+  gap: 1rem;
+}
+
+.biodata img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.nama h2 {
+  font-size: 2.5rem;
+}
+
+.nama p {
+  font-size: 1.5rem;
+}
+
+.paragraf {
+  text-align: justify;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: 5em;
+  font-size: 2rem;
+}
+
+.paragraf p {
+  font-size: 1.3rem;
+}
+
+.paragraf h3 {
+  font-size: 2rem;
+}
+
+.paragraf h4 {
+  font-size: 2rem;
+}
+
+.list-container {
+  text-align: justify;
+  margin-right: 10px;
+}
+
+.list-container li {
+  font-size: 1.3rem;
+}
+
+.desktop {
+  display: block;
+}
+
+.desktop h1 {
+  font-size: 2rem;
+}
+
+.desktop p {
+  font-size: 1.3rem;
+}
+
+.video {
+  text-align: center;
+}
+
+.handphone-version {
+  display: none;
+}
+
+/*ukuran iPad*/
+nav {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+nav button a {
+  text-decoration: none;
+  color:#daa520;
+}
+
+* {
+  font-family: Poppins, Sans-Serif;
+}
+
+@media (min-width: 768px) and (max-width: 1023px){
+nav ul.nav-links {
+  list-style: none;
+  display: flex;
+  text-decoration: none;
+}
+
+nav .logo a {
+  font-family: Montserrat;
+  font-weight: bold;
+}
+
+.logo a {
+  text-decoration: none;
+  font-family: Montserrat;
+  font-size: 1.5rem;
+  font-weight: 3px;
+  color: #daa520;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+}
+
+nav li {
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav button {
+  background-color: transparent; 
+  border: 2px solid #daa520;
+  border-radius: 2rem;
+  color: #daa520;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+header {
+  text-align: center;
+  position: relative;
+  width: 100%;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  border-radius: 20px;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+}
+
+.banner-text button {
+  /* Gaya tombol disesuaikan dengan kebutuhan */
+  background-color: transparent;
+  color: white;
+  padding: 10px 20px;
+  border: 2px solid #ffff;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+.banner-text button a{
+  text-decoration: none;
+  color: white;
+}
+
+
+header img {
+  width: 100%;
+  position: relative;
+}
+
+main {
+  background-color: #ffff;  padding: 20px;
+ }
+}
+
+.desktop {
+  display: block;
+}
+
+.handphone-version {
+  display: none;
+}
+
+/*ukuran hp*/
+@media (max-width: 767px) {
+nav ul.nav-links {
+  display: none;
+}
+
+nav .logo a {
+  font-family: Montserrat;
+  font-weight: bold;
+}
+
+.logo a {
+  text-decoration: none;
+  font-family: Montserrat;
+  font-size: 1.5rem;
+  font-weight: 3px;
+  color: #daa520;
+}
+
+
+nav li {
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav button {
+  background-color: transparent; 
+  border: 2px solid #daa520;
+  border-radius: 2rem;
+  color: #daa520;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+nav button a {
+  text-decoration: none;
+  color:#daa520;
+}
+
+header {
+  text-align: center;
+  position: relative;
+  width: 100%;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  border-radius: 20px;
+}
+
+.banner-text h1 {
+  font-size: 1rem;
+}
+
+.banner-text p {
+  font-size: 5px;
+}
+
+.banner-text button {
+  /* Gaya tombol disesuaikan dengan kebutuhan */
+  background-color: transparent;
+  color: white;
+  font-size: 10px;
+  padding: 10px 20px;
+  margin-top: 5px;
+  border: 2px solid #ffff;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+.banner-text button a{
+  text-decoration: none;
+  color: white;
+}
+
+header img {
+  width: 100%;
+  position: relative;
+}
+
+main {
+  background-color: #ffff;
+  padding: 20px;
+  
+ }
+
+.biodata {
+  width: 180px;
+  height: 75px;
+  bottom: 270px;
+  margin: 0 auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffff;
+  border: 4px solid #daa520;
+  border-radius: 20px;
+  padding: 10px 5px;
+  gap: 1rem;
+}
+
+.biodata img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.nama h2 {
+  font-size: 1rem;
+}
+
+.nama p {
+  font-size: 0.5rem;
+}
+
+.paragraf {
+  text-align: justify;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: 1rem;
+}
+
+.paragraf p {
+  font-size: 1rem;
+}
+
+.paragraf h3 {
+  font-size: 1.5rem;
+}
+
+.paragraf h4 {
+  font-size: 1.5rem;
+}
+
+.list-container li {
+  font-size: 1rem;
+}
+
+.desktop {
+  display: none;
+}
+
+.handphone-version {
+  display: block;
+}
+
+.container-harga {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.harga h4 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.harga p {
+  text-align: justify;
+  font-size: 1rem;
+}
+
+.btn-harga {
+  padding: 10px 20px;
+  font-family: Poppins;
+  color: #daa520;
+  background-color: transparent;
+  border: 2px solid #daa520;
+  border-radius: 2rem;
+}
+
+.btn-harga a {
+  text-decoration: none;
+  color: #daa520;
+}
+
+.container-test {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.testimoni h5 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.testimoni p {
+  text-align: justify;
+  font-size: 1rem;
+}
+
+.btn-test {
+  padding: 10px 20px;
+  font-family: Poppins;
+  color: #daa520;
+  background-color: transparent;
+  border: 2px solid #daa520;
+  border-radius: 2rem;
+}
+
+.btn-test a {
+  text-decoration: none;
+  color: #daa520;
+}
+
+.container-test {
+  text-align: center;
+}
+
+.video {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.container-berita {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.berita h6 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.berita p {
+  text-align: justify;
+  font-size: 1rem;
+}
+
+.btn-berita {
+  padding: 10px 20px;
+  font-family: Poppins;
+  color: #daa520;
+  background-color: transparent;
+  border: 2px solid #daa520;
+  border-radius: 2rem;
+ }
+}
+
+.btn-berita a {
+  text-decoration: none;
+  color: #daa520;
+}
+
+footer {
+  background-color: #daa520;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.social-media {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.social-media a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 24px;
+  text-decoration: none;
+}

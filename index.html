@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.5.0/remixicon.min.css" integrity="sha512-T7lIYojLrqj7eBrV1NvUSZplDBi8mFyIEGFGdox8Bic92Col3GVrscbJkL37AJoDmF2iAh81fRpO4XZukI6kbA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">
+    <a href="#">Ana.</a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Beranda</a></li>
+      <li><a href="https://samiraku.com/PaketUmrohHaji">Harga</a></li>
+      <li><a href="#videotest">Testimoni</a></li>
+      <li><a href="https://samiraku.com/BeritaKita">Berita</a></li>
+    </ul>
+    <button><a href="https://samiraku.com/SamiraFitri">About Us</a></button>
+  </nav>
+
+  <header>
+    <img src="assets/img/bg6.jpg">
+    <div class="banner-text">
+      <h1>SELAMAT DATANG</h1>
+      <p>Umroh Dulu, Bayar Belakangan? Emang bisa? Bisa dong!! Hubungi saya dengan klik tombol di bawah ini untuk info selengkapnya</p>
+      <button><a href="https://wa.me/qr/3WLYQWXAFKPEP1">INFO SELENGKAPNYA</a></button>
+    </div>
+  </header>
+
+  <main>
+    <div class="biodata">
+      <img src="assets/img/profile-1.jpg">
+    <span class="nama">
+      <h2>Ana Risviana</h2>
+      <p>Mitra Samira Travel</p>
+    </div>
+
+<div class="paragraf">
+  <h3>Apa Itu Umrah?</h3>
+    <p>Umrah adalah pengalaman spiritual yang mendalam, memungkinkan setiap individu untuk memperdalam hubungan pribadi dengan Allah SWT.</p>
+      <p>Melalui tawaf di sekitar Ka'bah yang suci dan sa'i di antara bukit-bukit Safa dan Marwah, Umrah tidak hanya merupakan ibadah, tetapi juga sebuah perjalanan untuk menemukan kedamaian dan kebersamaan yang mendalam dengan umat Muslim dari seluruh dunia.</p>
+<p>Janganlah lewatkan kesempatan untuk mengunjungi Tanah suci, karena setiap langkah dalam Umrah membawa berkah, pengalaman dan pemahaman yang tidak ternilai harganya.</p>
+
+    <h4>PERSYARATAN MENJADI JAMAAH SAMIRA TRAVEL</h4></div>
+    <div class="list-container">
+      <ol type="1">
+        <li>Foto KTP</li>
+        <li>Foto KK</li>
+        <li>Foto sertifikat Vaksin Meningitis (sesuai update aturan berlaku)</li>
+        <li>Foto sertifikat Vaksin Covid (Sesuai update aturan berlaku)<li>
+        <li>Asuransi Bpjs atau sejenisnya (sesuai update aturan berlaku)</li>
+        <li>Buku Fisik passpor (diserahkan ke Kantor untuk proses Visa)</li>
+      </ol>
+    </div>
+    </div>
+    
+   <div class="desktop">
+     <h1>Testimoni Peserta Umrah</h1>
+     <p>Ini merupakan testimoni dari salah satu peserta Umrah</p>
+     
+   <div class="video" id="videotest">
+        <video width="720" height="480" controls>
+  <source src="assets/video/testimoni.mp4" type="video/mp4">
+  <source src="assets/video/testimoni.ogg" type="video/ogg">
+Your browser does not support the video tag.
+</video>
+     </div>
+   </div>
+    
+    <div class="handphone-version">
+      <div class="harga">
+      <h4>Ingin Tau Harganya?</h4>
+      <p>DP cuma 7 Juta - 8 Juta? Yuk, cek harga selengkapnya dengan pencet tombol di bawah ini</p>
+      <div class="container-harga">
+      <button class="btn-harga"><a href="https://samiraku.com/PaketUmrohHaji">HARGA PAKET</a></button>
+      </div>
+      <div class="testimoni">
+        <h5>Ingin Tau Review Para Peserta Travel Kami?</h5>
+        <p>Kami memiliki berbagai review dari para peserta travel kami sebelumnya. Pencet tombol di bawah ini untuk melihat testimoninya</p>
+        
+      
+     <div class="video" id=videotest>
+        <video width="320" height="240" controls>
+  <source src="assets/video/testimoni.mp4" type="video/mp4">
+  <source src="assets/video/testimoni.ogg" type="video/ogg">
+Your browser does not support the video tag.
+</video>
+     </div>
+      </div>
+      </div>
+      <div class="berita">
+        <h6>Berita Terkini</h6>
+        <p>Temukan berita terkini yang informatif mengenai Umroh dan Haji dengan pencet tombol di bawah ini</p>
+        <div class="container-berita">
+      <button class="btn-berita"><a href="https://samiraku.com/BeritaKita">BERITA</a></button>
+      </div>
+      </div>
+      </div>
+    </div>
+  </main>
+
+<footer>
+    <div class="social-media">
+      <a href="https://www.instagram.com/anarisviana?igsh=MWN5dWs5OXJmYTBjMA==" target="_blank"><i class="ri-instagram-line"></i></a>
+      <a href="https://www.facebook.com/ana.risviana?mibextid=ZbWKwL" target="_blank"><i class="ri-facebook-fill"></i></a>
+      <a href="https://www.tiktok.com/@risviana10?_t=8rEAwsiOA4r&_r=1" target="_blank"><i class="ri-tiktok-fill"></i></a>
+    </div>
+    <p>&copy; Copyright 2024</p>
+  </footer>
+
+
+  <script>
+    // Fungsi untuk melakukan scroll smooth
+function scrollToSection(event) {
+    event.preventDefault();
+    const targetId = this.getAttribute('href');
+    const targetElement = document.querySelector(targetId);
+    targetElement.scrollIntoView({ behavior: 'smooth' });
+}
+
+// Ambil semua link pada navbar
+const navLinks = document.querySelectorAll('nav a');
+
+// Tambahkan event listener pada setiap link
+navLinks.forEach(link => {
+    link.addEventListener('click', scrollToSection);
+});
+
+$(document).ready(function() {
+  $(window).scroll(function() {
+    var videoTop = $('#videotest').offset().top;
+    var windowTop = $(window).scrollTop();
+
+    if (windowTop >= videoTop) {
+      $('#videotest').get(0).play();
+    } else {
+      $('#videotest').get(0).pause();
+    }
+  });
+});
+
+
+  </script>
+</body>
+</html>
+
